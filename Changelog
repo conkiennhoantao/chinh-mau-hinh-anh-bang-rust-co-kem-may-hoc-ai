@@ -1,0 +1,13 @@
+Changelog
+1.1.0
+- Added asynchronous image decoding with EXIF Orientation support.
+- Added background preview rendering with generation-based stale-result suppression.
+- Added background JPEG export with progress and cancellation.
+- Shared AI model and image buffers through Arc.
+- Resolved all color parameters once before the pixel loop.
+- Added conditional fast paths for HSL, grading, curves, isolation and blur.
+- Changed curves to floating-point lookup and added linear-light exposure / white balance.
+- Improved histogram precision, grain scaling and glow blur.
+- Updated Oklab clipping, LUT edge smoothing, Ridge solver and MLP learning-rate schedule.
+- Persisted favorites and app presets in the application data directory.
+- Added CPU thread limit via A7C_CPU_THREADS.
